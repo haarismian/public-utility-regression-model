@@ -96,5 +96,3 @@ Place `AICPA_regressionAnalysisData.csv` in the same directory as the notebook, 
 Haaris Mian
 
 ---
-
-Want me to save this as an actual `README.md` file you can drop straight into the repo?
